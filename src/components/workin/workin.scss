@@ -1,0 +1,274 @@
+@use "../../App.scss" as *;
+
+.workin {
+    width: 100vw;
+    height: 100vh;
+    padding: 1rem 5rem;
+    border: 1px solid #cccccc1b;
+    border-radius: 1rem;
+    @include mobile {
+        padding: 0.5rem;
+        height: auto;
+    }
+
+    .title {
+        h1 {
+            @include mobile {
+                font-size: 2.7rem;
+            }
+        }
+        .img-work {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            img {
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                object-fit: cover;
+                margin-right: 3px;
+                @include mobile {
+                   width: 25px;
+                   height: 25px;
+                }
+
+            }
+            h4 {
+                margin: 0;
+                font-size: 1.7rem;
+                font-weight: 500;
+                @include mobile {
+                    font-size: 1.5rem;
+                }
+
+                span {
+                    color: rgb(0, 254, 25);
+                    font-weight: 900;
+                }
+            } 
+        }
+    }
+    .upWork {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @include mobile {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .contactUpWork {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+            @include mobile {
+                justify-content: start;
+                margin-bottom: 0.5rem;
+            }
+            .avatar {
+               position: relative;
+               width: 80px;
+               height: 80px;
+             img {
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                object-fit: contain; // أو contain حسب ما تحب
+                background-color: #fff;
+             } 
+              &::after {
+                  content: "";
+                  position: absolute;
+                  top: 5px;
+                  left: 5px;
+                  width: 12px;
+                  height: 12px;
+                  border-radius: 50%;
+                  background-color: #1eff00; // اللون الأخضر
+                  border: 2px solid #fff; // عشان يبان فوق الصورة
+                }
+
+               
+                @include mobile {
+                    width: 70px;
+                    height: 70px;
+                }
+
+            }
+            .name {
+                display: flex;
+                flex-direction: column;
+                h5 {
+                    font-size: 2rem;
+                    font-weight: 600;
+                    margin: 0;
+                    @include mobile {
+                        font-size: 1.5rem;
+                    }
+                }
+                .location {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                        filter: brightness(2) invert(1);
+                        object-fit: cover;
+                        background: transparent;
+
+                    }
+                    p {
+                        font-size: 1.1rem;
+                        margin: 0;
+                    }
+                }
+            }
+        }
+        .btn-upWork {
+            a {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                background-color: #1eff00;
+                color: #fff;
+                padding: 3px 6px;
+                border-radius: 0.7rem;
+                transition: all 0.3s ease-in-out;
+                @include mobile {
+                    width: fit-content;
+                }
+
+
+                
+                h5 {
+                  font-size: 1.5rem;
+                  font-weight: 600;
+                  margin: 0;
+                  @include mobile {
+                    font-size: 1.2rem;
+                  }
+
+                }
+                img {
+                    width: 20px;
+                    height: 20px;
+                    margin: 0;
+                    object-fit: contain;
+                    display: none;
+                    filter: brightness(0) invert(1);
+                }
+                &:hover {
+                    background-color: #04f931c9; /* لون أفتح */
+                    transform: scale(1.05);   /* تكبير بسيط */
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* ظل بسيط */
+               }
+            }
+        }
+    }
+    .title-job {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 2rem;
+        padding-left: 1rem;
+        padding-right: 3rem;
+        @include mobile {
+            padding: 0.5rem;
+        }
+
+        .name-job {
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+
+           h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+            @include mobile {
+              font-size: 1.3rem;
+              font-weight: 600;
+            }
+           }
+           p {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+            background-color: #6B6B83;
+            border-radius: 0.5rem;
+            padding: 0.2rem 0.5rem;
+            @include mobile {
+                font-size: 1rem;
+                font-weight: 400;
+            }
+           }
+        } 
+    
+    .disc {
+        width: 80%;
+        @include mobile {
+            width: 100%;
+        }
+        
+        h4 {
+            font-size: 1.5rem;
+            color: #ddd;
+            @include mobile {
+                font-size: 1.3rem;
+            }
+        }
+        h5 {
+            font-size: 1.3rem;
+            color: #ddd;
+            @include mobile {
+                font-size: 1.2rem;
+            }
+        }
+    }
+    .counter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: #1f1fa900;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12), 
+                    0 4px 10px rgba(0, 0, 0, 0.08);
+        padding: 0.5rem 0.2rem;
+        border-radius: 0.5rem;
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18), 
+            0 6px 15px rgba(0, 0, 0, 0.12);
+            transform: translateY(-5px);
+        }
+
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            @include mobile {
+                font-size: 1.7rem;
+                font-weight: 500;
+            }
+        }
+        p {
+            font-size: 1.2rem;
+            @include mobile {
+                font-size: 1rem;
+            }
+        }
+    }
+    .counterList {
+        display: flex;
+        justify-content:flex-start;
+        gap: 2rem;
+        padding-top: 2rem;
+
+    }
+   }
+}

@@ -1,0 +1,123 @@
+@use "../../App.scss" as *;
+
+.home {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    // justify-content: center;
+
+    .info {
+        flex: 1;
+        max-width: 60%;
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        padding-top: 5rem;
+
+        h3 {
+          color: #b9bfb8;
+          font-weight: 200;
+          @include mobile {
+            font-size: 1.2rem;
+          }
+          
+        }
+
+        .details {
+            padding-left: 1rem;
+
+            h1 {
+                font-size: 3rem;
+                font-weight: 700;
+
+                @include mobile {
+                   font-size: 2rem;
+                   font-weight: 600;
+                }
+            }
+            h4 {
+                font-size: 2rem;
+                font-weight: 500;
+                padding-bottom: 1rem;
+                color: #b9bfb8;
+            }
+            p {
+                font-size: x-large;
+                max-width: 50%;
+
+                @include mobile {
+                  max-width: 95%;
+
+                }
+            }
+
+            .social {
+               a {
+                img {
+                   width: 2rem;
+                   background-color: #fff;
+                   border-radius: 15%;
+                   padding: 4px;
+                   margin: 6px;
+                   transition: 0.2s;
+
+                    &:hover {
+                       box-shadow: 3px 0px 20px rgba($color: #8585A7, $alpha: 1.0);
+                    }
+                }
+              }
+            }
+        }
+    }
+
+    .image {
+        flex: 1;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+
+        @include mobile {
+          display: none;
+        }
+
+        img {
+          width: 80%;
+          height: auto;
+          object-fit: cover;
+          image-rendering: crisp-edges;
+          -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent);
+        }
+    }
+
+    .down {
+       width: 40px;
+       position: absolute;
+       bottom: 130px;
+       left: 50%;
+       transform: translate(-50%, 0);
+       animation: dropDown 2s infinite;
+
+       @include mobile {
+        display: none;
+       }
+    }
+
+    .down2 {
+       animation-delay: 0.3s; // تأخير لبدء الحركة بعد السهم الأول
+    }
+    .down3 {
+       animation-delay: 0.5s; // تأخير أطول لبدء الحركة بعد الثاني
+    }
+}
+
+
+@keyframes dropDown {
+  0% {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, 60px);
+    opacity: 0;
+  }
+}

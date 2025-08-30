@@ -1,0 +1,86 @@
+@use "../../App.scss" as *;
+
+.about {
+    padding-top: 2.5rem;
+    width: 100vw;
+    height: auto;
+
+     @include mobile {
+        padding-bottom: 8rem;
+     }
+
+    .about-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        align-items: center;
+        gap: 3rem;
+
+        @include mobile {
+           flex-direction: column-reverse;
+        }
+
+        .image {
+            width: 30%;
+            height: auto;
+            min-width: 30%;
+            max-height: 30%;
+
+            @include mobile {
+                width: 100%;
+            }
+
+           img {
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+           }
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+
+            p {
+                font-size: 1.34rem;
+                font-weight: 400;
+            }
+            .p-work {
+                font-size: 1.34rem;
+                font-weight: 400;
+                color: #b9bfb8;
+            }
+
+            .about-skills {
+                width: 100%;
+                @include mobile {
+                    // display: none;
+                }
+
+               .about-skill {
+                margin-bottom: 5px;
+                display: flex;
+                align-items: center; 
+                gap: 10px;
+                p {
+                    min-width: 110px;
+                    color: #ccc;
+                    margin: 0 0 5px;
+                    font-weight: bold;
+                    // margin-right: 20px;
+                }
+                .skill-bar {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    text-align: center;
+                    height: 8px;
+                    background: linear-gradient(to right, #3A2E65, #5E4B8B, #A77DFF);
+                    border-radius: 4px;
+                    transition: width 0.5s ease-in-out;
+                }
+               }
+            }
+        }
+    }
+}

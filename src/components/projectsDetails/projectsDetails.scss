@@ -1,0 +1,241 @@
+@use "../../App.scss" as *;
+
+.btn-foundPage {
+    border: 1px solid #ccc;
+    background-color: #3a2e65;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+    padding: 0.3rem 3rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    h4 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #fff;
+        margin: 0;
+    }
+    img {
+        width: 30px;
+        height: 20px;
+        object-fit: contain; // تحافظ على أبعاد الصورة
+        filter: brightness(0) invert(1); // لو الصورة غامقة يتحول لونها لأبيض
+    }
+    &:hover {
+        transform: translateX(-3px);
+    }
+}
+.details {
+    width: 100vw;
+    height: auto;
+
+    .head {
+        background: linear-gradient(to right, #3a2e65, #5e4b8b, #a77dff);
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+        @include mobile {
+          gap: 2rem;
+        }
+
+        .btn-back {
+            border: 1px solid #ccc;
+            background-color: #3a2e65;
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            gap: 5px;
+            padding: 0.3rem 3rem;
+            border-radius: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            @include mobile {
+                padding: 0.2rem 1rem;
+            }
+
+            h4 {
+                font-size: 1.3rem;
+                font-weight: 600;
+                color: #fff;
+                margin: 0;
+                @include mobile{
+                    font-size: 1.1rem;
+                    font-weight: 400;
+                }
+            }
+
+            img {
+                width: 30px;
+                height: 20px;
+                object-fit: contain; // تحافظ على أبعاد الصورة
+                filter: brightness(0) invert(1); // لو الصورة غامقة يتحول لونها لأبيض
+            }
+
+            &:hover {
+               transform: translateX(-3px);
+            }
+        }
+
+        .info {
+            h1 {
+                font-size: 3rem;
+                font-weight: 600;
+                @include mobile {
+                    font-size: 1.9rem;
+                    font-weight: 500;
+                }
+            }
+            p {
+                font-size: 1.3rem;
+                max-width: 70%;
+                @include mobile {
+                  font-size: 1.1rem;
+                  max-width: 100%;
+                }
+            }
+        }
+    }
+
+    .box-content {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem;
+        gap: 2rem;
+
+        @include mobile {
+          flex-direction: column-reverse;
+        }
+
+        .tools {
+            flex: 0.5;
+
+            .butn {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                @include mobile {
+                    gap: 0.5rem;
+                }
+
+                button {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    text-align: center;
+                    width: 100%;
+                    border: none;
+                    padding: 0.5rem;
+                    border-radius: 1rem;
+                    color: #fff;
+                    background-color: #3a2e65;
+                    transition: all 0.3s ease;
+
+                    img {
+                        width: 25px;
+                        object-fit: contain; // تحافظ على أبعاد الصورة
+                        filter: brightness(0) invert(1);
+                        transition: transform 0.3s ease;
+
+                    }
+                    h3 {
+                        font-size: 1.5rem;
+                        font-weight: 600;
+                        margin: 0;
+                        margin-left: 0.3rem; 
+                        @include mobile {
+                            font-size: 1.3rem;
+                            font-weight: 500;
+                        }
+                    }
+
+                     &:hover {
+                        transform: translateY(-3px);
+                     }
+                }
+            }
+
+            .skill {
+               display: flex;
+               flex-direction: column;
+               gap: 1rem;
+               padding-top: 2rem;
+
+               @include mobile {
+                gap: 0.5rem;
+               }
+
+               h2 {
+                font-size: 2rem;
+                font-weight: 600;
+               }
+               .sk {
+                 display: flex;
+                 gap: 0.5rem;
+                 flex-wrap: wrap;
+
+                 span {
+                   padding: 0.3rem 0.5rem;
+                   border-radius: 1rem;
+                   border: 1px solid #ccc;
+                 }
+               }
+            }
+
+            .feature-project {
+                display: flex;
+                flex-direction: column;
+                gap: 0.3rem;
+                padding: 1rem 0.3rem 1rem 0.5rem;
+                margin-top: 2rem;
+                border-radius: 1rem;
+                background-color: #a67dff09;
+                
+
+                h2 {
+                font-size: 2rem;
+                font-weight: 600;
+                }
+                .feature {
+                    display: block;
+                    
+                    p {
+                        font-size: 1.1rem;
+                        font-weight: 500;
+                    }
+                }
+            }
+            .challenges {
+                background-color: #ceccd711;
+                h2 {
+                    font-size: 1.7rem;
+                }
+            }
+        }
+
+        .content {
+            flex: 1;
+
+            .desc {
+                h1 {
+                    font-size: 3rem;
+                    font-weight: 800;
+                    @include mobile {
+                        font-size: 2rem;
+                        font-weight: 600;
+                    }
+                }
+                p {
+                    font-size: 1.2rem;
+                    @include mobile {
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+@use "../../App.scss" as *;
+
+.footer {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #21145f91, #423c6183);
+
+    .footerInfo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+      padding: 3rem;
+      @include mobile {
+        padding: 2rem 1rem;
+      }
+
+      h3 {
+        font-size: 2.1rem;
+        font-weight: 600;
+        @include mobile {
+          font-size: 1.7rem;
+        }
+      }
+
+      .footerCopy {
+        font-size: 1.1rem;
+      }
+
+    }
+}

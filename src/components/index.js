@@ -1,0 +1,9 @@
+export { default as Navbar} from "./navbar/Navbar";
+export { default as Home} from "./home/Home";
+export { default as About} from "./about/About";
+export { default as Certificate} from "./certificates/Certificate";
+export { default as Project} from "./projects/Project";
+export { default as WorkIn} from "./workin/WorkIn";
+export { default as Skills} from "./skills/Skills";
+export { default as Contact} from "./contact/Contact";
+export { default as Footer} from "./footer/Footer";

@@ -1,0 +1,208 @@
+@use "../../App.scss" as *;
+
+.project {
+    width: 100vw;
+    height: auto;
+    padding-top: 3rem;
+
+    @include mobile {
+    padding-top: 1rem;
+
+    }
+
+    .title {
+        h1 {
+          @include mobile {
+            font-size: 2rem;
+            font-weight: 600;
+          }
+        }
+        p {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #b9bfb8;
+
+            @include mobile {
+              font-size: 1rem;
+              font-weight: 400;
+            }
+        }
+    }
+
+    .boxs {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+
+        .box {
+            width: 48%;
+            border: 1px solid #18184b;
+            border-radius: 1rem;
+            box-shadow: 
+            0 2px 5px rgba(0, 0, 0, 0.4),
+            0 5px 15px rgba(0, 0, 0, 0.3),
+            0 0 20px rgba(167, 125, 255, 0.25);
+            
+            &:hover {
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4), 
+            0 0 15px rgba(167, 125, 255, 0.2);
+
+            }
+            @include mobile {
+                width: 100%;
+            }
+
+
+
+            img {
+                width: 100%;
+                border-radius: 1rem;
+                padding-bottom: 1rem;
+                object-fit: cover;
+            }
+
+            h2 {
+                padding-left: 1rem;
+                font-size: 2rem;
+                font-weight: 500;
+                @include mobile {
+                  font-size: 1.5rem;
+                }
+            }
+            p {
+                padding-left: 1rem;
+                color: #dee0dd;
+                font-size: 1.1rem;
+                @include mobile {
+                  font-size: 1rem;
+                }
+            }
+
+            .skill {
+                padding-left: 1rem;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.7rem;
+                padding-bottom: 1.2rem;
+                @include mobile {
+                   gap: 0.5rem;
+                }
+
+               
+                span {
+                   border: 1px solid #6B6B83;
+                   background-color: rgb(62, 76, 113);
+                   color: rgb(255, 255, 255);
+                   padding: 0.2rem 1rem;
+                   border-radius: 1rem;
+                   text-align: center;
+                   font-size: 1.1rem;
+                   @include mobile {
+                     font-size: 1rem;
+                   }
+                }
+            }
+
+            .btn-links {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                gap: 0.7rem;
+                margin-bottom: 1rem;
+
+                a {
+                button {
+                    border: none;
+                    padding: 0.5rem 1rem;
+                    border-radius: 0.8rem;
+                    display: flex;
+                    align-items: center;
+                    text-align: center;
+                    gap: 5px;
+                    color: #fff;
+                    background: linear-gradient(135deg, #6a11cb, #011b47);
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    width: 100%;
+
+                    img {
+                        width: 25px;
+                        padding: 0;
+                        object-fit: contain; // تحافظ على أبعاد الصورة
+                        filter: brightness(0) invert(1); 
+                        transition: transform 0.3s ease;
+                    }
+
+                    &:hover {
+                      transform: translateY(-3px); // يطلع لفوق شوية
+                      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                      background: linear-gradient(135deg, #6b11cbcd, #011b47c4);
+                    }  
+
+                    span {
+                        font-size: 1.2rem;
+                        font-weight: 500;
+                    } 
+                }
+                &:first-child {
+                  flex: 1.8;
+                }
+                &:nth-child(2) {
+                  flex: 1.5;
+                }
+                &:nth-child(3) {
+                  @include mobile {
+                    display: none;
+                  }
+                }
+                    
+                
+            }
+                
+            }
+        }
+    }
+
+    .all-project {
+        padding: 3rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        
+        .all-pro {
+            background-color: #3A2E65;
+            width: fit-content;
+            padding: 0.4rem 1rem;
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4), 
+            0 0 15px rgba(167, 125, 255, 0.2);
+
+            h2 {
+              font-weight: 500;
+            }
+
+            img {
+                width: 25px;
+                transition: transform 0.3s ease;
+                object-fit: contain; // تحافظ على أبعاد الصورة
+                filter: brightness(0) invert(1);
+            }
+
+            &:hover {
+                transform: translateX(5px);
+            }
+        }
+        
+    }
+}

@@ -1,0 +1,69 @@
+
+.button-click {
+    background-color: #6B6B83;
+    color: #ffff;
+    padding: 0.4rem;
+    border-radius: 10px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+       background-color: #8282a3; /* لون أفتح */
+       transform: scale(1.05);   /* تكبير بسيط */
+       box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* ظل بسيط */
+    }
+}
+
+.title {
+    text-align: center;
+    padding-bottom: 2rem;
+   
+    h1 {
+      font-size: 3.2rem;
+      font-weight: bold;
+    }
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #1A172D;
+    color: #fff;
+    overflow-x: hidden;
+    font-family: 'Tajawal', 'Segoe UI', sans- !important;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+// responsive
+@mixin mobile {
+    @media (max-width: 738px) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (min-width: 739px) and (max-width: 1024px) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (max-width: 1025px) {
+        @content;
+    }
+}

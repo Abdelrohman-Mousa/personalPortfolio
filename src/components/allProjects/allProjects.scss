@@ -1,0 +1,250 @@
+@use "../../App.scss" as *;
+
+.all-pro {
+    width: 100vw;
+    height: auto;
+    .head {
+        background: linear-gradient(to right, #3a2e65, #5e4b8b, #a77dff);
+        padding: 1rem;
+        @include mobile {
+            padding: 0.7rem;
+        }
+        .btn-back {
+            border: 1px solid #ccc;
+            background-color: #3a2e65;
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            gap: 5px;
+            padding: 0.3rem 3rem;
+            border-radius: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            @include mobile {
+                padding: 0.2rem 1rem;
+            }
+
+            img {
+                width: 25px;
+                padding: 0;
+                object-fit: contain; // تحافظ على أبعاد الصورة
+                filter: brightness(0) invert(1);
+                transition: transform 0.3s ease;
+
+            }
+
+            h4 {
+                font-size: 1.3rem;
+                font-weight: 600;
+                margin: 0;
+                @include mobile{
+                    font-size: 1.1rem;
+                    font-weight: 400;
+                }
+            }
+
+            &:hover {
+                transform: translateX(-3px);
+            }
+        }
+
+        .title {
+            padding: 5rem;
+            @include mobile {
+                padding: 1rem;
+            }
+            h1 {
+               font-size: 4rem;
+               @include mobile {
+                font-size: 3rem;
+                font-weight: 600;
+               }
+            }
+            p {
+              font-size: 1.2rem;
+              @include mobile {
+                font-size: 0.9rem;
+              }
+            }
+            .line {
+                width: 40%;
+                height: 2px;
+                background: linear-gradient(to right, #a77dff, #5e4b8b, #3a2e65);
+                margin: auto;
+            }
+        }
+    }
+
+    .projects {
+        .allProjects {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 2rem;
+            @include mobile {
+               padding: 0.5rem;
+               gap: 0rem;
+            }
+
+            .project {
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+                text-align: center;
+                @include mobile {
+                    flex-direction: column;
+                    width: 100%;
+                }
+
+                .image {
+                    flex: 1;
+                    width: 50%;
+                       @include mobile {
+                        width: 100%;
+                    }
+                    img {
+                      width: 100%;
+                      border-radius: 1rem;
+                      box-shadow: 
+                       0 2px 5px rgba(0, 0, 0, 0.4),
+                       0 5px 15px rgba(0, 0, 0, 0.3),
+                       0 0 20px rgba(167, 125, 255, 0.25);
+                    }
+                }
+
+                .info {
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+                    padding: 1rem;
+                    gap: 3rem;
+                    @include mobile {
+                       gap: 1rem;
+                       padding: 0;
+                       padding-bottom: 2rem;
+                    }
+                    .desc {
+                        display: flex;
+                        flex-direction: column;
+                        padding: 1.6rem;
+                        @include mobile {
+                          padding: 0.3rem;
+                        }
+
+                        h2 {
+                           display: flex;
+                           font-size: 2.5rem;
+                           font-weight: 700;
+                           @include mobile {
+                              font-size: 1.5rem;
+                              font-weight: 600;
+                           }
+                        }
+                        p {
+                          color: #ccc;
+                          font-size: 1.1rem;
+                          @include mobile {
+                            font-size: 0.9rem;
+                          }
+                        }
+
+                        .icons {
+                            display: flex;
+                            flex-wrap: wrap;
+                            align-items: center;
+                            text-align: center;
+                            gap: 1rem;
+                            @include mobile {
+                                gap: 0.5rem;
+                            }
+
+                            span {
+                                font-size: 1.1rem;
+                                font-weight: 500;
+                                border: 1px solid #ccc;
+                                border-radius: 1rem;
+                                padding: 0.2rem 0.7rem;
+                                @include mobile {
+                                    font-size: 1rem;
+                                }
+                            }
+                        }
+                    }
+
+                    .btn-linkk {
+                        display: flex;
+                        gap: 1rem;
+                        @include mobile {
+                            gap: 0.5rem;
+                        }
+
+                        button {
+                            text-decoration: none;
+                            border: none;
+                            outline: none;
+                            padding: 0.5rem 1rem;
+                            border-radius: 0.8rem;
+                            display: flex;
+                            align-items: center;
+                            text-align: center;
+                            gap: 5px;
+                            color: #fff;
+                            background: linear-gradient(to right, #3A2E65, #5E4B8B, #A77DFF);
+                            cursor: pointer;
+                            transition: all 0.3s ease;
+                            @include mobile {
+                              padding: 0.2rem 0.5rem;
+                              gap: 2px;
+                            }
+                   
+                            img {
+                                width: 25px;
+                                transition: transform 0.3s ease;
+                                filter: brightness(0) invert(1); 
+
+                            }
+
+                            span {
+                              font-size: 1.2rem;
+                              font-weight: 500;
+                              @include mobile {
+                                font-size: 1.1rem;
+                              }
+                            }
+
+                            &:hover {
+                               transform: translateY(-3px); // يطلع لفوق شوية
+                               box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                               background: linear-gradient(to right, #5E4B8B, #A77DFF, #3A2E65); // عكس التدرج
+                            } 
+                            &:first-child {
+                              flex: 0.5;
+                            }
+                            &:nth-child(2) {
+                              flex: 0.4;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .last {
+        background: linear-gradient(to right, #3A2E65, #5E4B8B, #A77DFF);
+        padding: 2rem;
+        margin-top: 3rem;
+        @include mobile {
+          padding: 1rem;
+        }
+      
+
+        h3 {
+            font-size: x-large;
+            text-align: center;
+            @include mobile {
+                font-size: large;
+            }            
+        }
+    }
+}
