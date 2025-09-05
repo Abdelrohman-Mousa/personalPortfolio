@@ -12,12 +12,15 @@
         flex-direction: column;
         gap: 3rem;
         padding-top: 5rem;
-
+        
+        @include mobile {
+          max-width: 100%;
+        }
         h3 {
           color: #b9bfb8;
           font-weight: 200;
           @include mobile {
-            font-size: 1.2rem;
+            font-size: 1.5rem;
           }
           
         }
@@ -30,7 +33,7 @@
                 font-weight: 700;
 
                 @include mobile {
-                   font-size: 2rem;
+                   font-size: 1.8rem;
                    font-weight: 600;
                 }
             }

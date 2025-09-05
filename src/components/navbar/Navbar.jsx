@@ -14,7 +14,7 @@ const Navbar = () => {
         </div>
         <div className='box'>
            <div className='cv button-click'>
-            <a href="/cv/AbdelrohmanMousaMareiFront-End(CV).pdf" target="_blank" rel="noopener noreferrer">{t("downloadCv")}</a>
+            <a href="/cv/Abdelrohman-Mousa-MareiFrontCV.pdf" target="_blank" rel="noopener noreferrer">{t("downloadCv")}</a>
            </div>
            <div className='contact button-click'>
             <a href="#Contact">{t("contact")}</a>
