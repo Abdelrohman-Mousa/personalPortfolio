@@ -19,6 +19,9 @@
         @include mobile {
            flex-direction: column-reverse;
         }
+        @include tablet {
+           flex-direction: column-reverse;
+        }
 
         .image {
             width: 30%;
@@ -28,6 +31,9 @@
 
             @include mobile {
                 width: 100%;
+            }
+            @include tablet {
+              width: 60%;
             }
 
            img {

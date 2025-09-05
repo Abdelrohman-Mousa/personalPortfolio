@@ -4,7 +4,6 @@
     width: 100vw;
     height: 100vh;
     display: flex;
-    // justify-content: center;
 
     .info {
         flex: 1;
@@ -47,7 +46,9 @@
 
                 @include mobile {
                   max-width: 95%;
-
+                }
+                @include tablet {
+                   max-width: 90%;
                 }
             }
 
@@ -73,13 +74,16 @@
     .image {
         flex: 1;
         display: flex;
-    justify-content: center;
-    align-items: center;
+        justify-content: center;
+        align-items: center;
 
         @include mobile {
           display: none;
         }
-
+        @include tablet {
+        display: none;
+        }
+ 
         img {
           width: 80%;
           height: auto;
@@ -98,6 +102,9 @@
        animation: dropDown 2s infinite;
 
        @include mobile {
+        display: none;
+       }
+       @include tablet {
         display: none;
        }
     }

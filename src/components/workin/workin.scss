@@ -10,6 +10,9 @@
         padding: 0.5rem;
         height: auto;
     }
+    @include tablet {
+       padding: 2rem;
+    }
 
     .title {
         h1 {
@@ -56,6 +59,9 @@
             display: flex;
             flex-direction: column;
             align-items: flex-start;
+        }
+        @include tablet {
+          flex-direction: column;
         }
 
         .contactUpWork {
@@ -212,7 +218,10 @@
     .disc {
         width: 80%;
         @include mobile {
-            width: 100%;
+          width: 100%;
+        }
+        @include tablet {
+          width: 100%;
         }
         
         h4 {
