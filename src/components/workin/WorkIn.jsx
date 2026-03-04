@@ -101,8 +101,8 @@ const WorkIn = () => {
            </div>
 
           <div className="counterList">
-            <Counter from={0} to={12} text={t("ProjectsCompleted")}/>
-            <Counter from={0} to={3} text={t("SatisfiedClients")}/>
+            <Counter from={0} to={20} text={t("ProjectsCompleted")}/>
+            <Counter from={0} to={15} text={t("SatisfiedClients")}/>
           </div>
         </motion.div>
 

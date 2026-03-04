@@ -33,7 +33,7 @@ const Contact = () => {
     e.preventDefault();
     setLoading(true);
 
-    emailjs.sendForm('service_mw27qe6', 'template_d9ni09m', formRef.current, '1wtAkqRzMP0zqrDeN')
+    emailjs.sendForm('service_6mlr5jh', 'template_pzfs93o', formRef.current, '1wtAkqRzMP0zqrDeN')
       .then((result) => {
           setSuccess(true);
           setLoading(false);

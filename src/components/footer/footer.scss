@@ -24,6 +24,24 @@
         }
       }
 
+      .social-link {
+        display: flex;
+        flex-wrap: wrap;
+        a {
+          img {
+             width: 2rem;
+             border-radius: 15%;
+             background-color: #fff;
+             margin: 6px;
+             padding: 4px;
+             transition: 0.2s;
+             &:hover {
+               box-shadow: 3px 0px 20px rgba($color: #8585A7, $alpha: 1.0);
+             }
+          }
+        }
+      }
+
       .footerCopy {
         font-size: 1.1rem;
       }

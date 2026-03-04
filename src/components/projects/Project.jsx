@@ -158,14 +158,14 @@ const Project = () => {
          ))}
       </motion.div>
 
-      <div className='all-project'>
-        <Link to="/projects">
-          <div className='all-pro' >
-            <h2>{t("ALLProjectsButton")}</h2>
-            <img src="./assets/icons/right-arrow1.png" alt="arrow" />
-          </div>
-        </Link>
-      </div>
+        <div className='all-project'>
+      <Link to="/projects">
+            <div className='all-pro' >
+              <h2>{t("ALLProjectsButton")}</h2>
+              <img src="./assets/icons/right-arrow1.png" alt="arrow" />
+            </div>
+      </Link>
+        </div>
       
     </div>
   )
