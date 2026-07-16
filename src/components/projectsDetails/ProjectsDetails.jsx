@@ -97,7 +97,7 @@ const projects = [
     ],
     
     links: {
-      live: "https://friendly-clafoutis-b25ad2.netlify.app/",
+      live: "https://chat-app-rn1c.vercel.app/",
       github: "https://github.com/Abdelrohman-Mousa/chatApp" ,
     },
   },
@@ -178,7 +178,7 @@ const projects = [
     ],
 
     links: {
-      live: "https://aquamarine-hummingbird-1093cf.netlify.app/",
+      live: "https://an-e-commerce-website-for-selling.vercel.app/",
       github: "https://github.com/Abdelrohman-Mousa/An-e-commerce_website_for_selling_clothes" ,
     },
   },
@@ -203,7 +203,7 @@ const projects = [
       t("portfoliobrother.challenge4"),
     ],
     links: {
-      live: "https://my-portfolio-marei.netlify.app/",
+      live: "https://mohamed-marei.vercel.app/",
       github: "https://github.com/Abdelrohman-Mousa/portfolio-2" ,
     },
   },
@@ -228,7 +228,7 @@ const projects = [
       t("todoList.challenge4"),
     ],
     links: {
-      live: "https://todoollistt.netlify.app/",
+      live: "https://to-do-list-7lk8.vercel.app/",
       github: "https://github.com/Abdelrohman-Mousa/ToDoList_App",
     },
   },
@@ -254,7 +254,7 @@ const projects = [
     ],
 
     links: {
-      live: "https://gemiiniclone.netlify.app/",
+      live: "https://gemini-clone-two-sand.vercel.app/",
       github: "https://github.com/Abdelrohman-Mousa/Gemini_Clone",
     },
   },
