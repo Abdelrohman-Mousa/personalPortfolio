@@ -65,20 +65,35 @@ const AllProjects = () => {
       description: t("descBigProjectChat"),
       tech: ["React.js", "React Router","SCSS", "Tailwind CSS", "Framer Motion", "Firebase"],
       links: {
-        live: "https://friendly-clafoutis-b25ad2.netlify.app/",
+        live: "https://chat-app-rn1c.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/chatApp",
       },
     },
     {
       id: 3,
-      title: t("MuslimPrayerTitle"),
-      image: "/assets/images/prayer.png",
-      description: t("prayerBigDesc"),
-      tech: ["React.js", "Material UI", "Moment.js", "Aladhan API",  t("ResponsiveDesign")],
+
+      title: t("engineeringTitle"),
+
+      image: "/assets/images/engineering-consulting.png",
+
+      description: t("engineeringShortDescription"),
+
+      tech: [
+        "React.js",
+        "TypeScript",
+        "SCSS",
+        "Firebase",
+        "React Router",
+        "React i18next",
+        "EmailJS",
+        "Cloudinary",
+        t("ResponsiveDesign"),
+      ], 
+
       links: {
-        live: "https://glittering-gecko-4ba62d.netlify.app/",
-        github: "https://github.com/Abdelrohman-Mousa/Prayer",
-      },
+        live: "https://engineering-consulting-platform.vercel.app/",
+        github: "https://github.com/Abdelrohman-Mousa/Engineering-Consulting-Platform",
+     },
     },
     {
       id: 4,
@@ -87,7 +102,7 @@ const AllProjects = () => {
       description: t("descBigECommerce"),
       tech: ["HTML", "CSS", "JavaScript", "LocalStorage", "DOM Manipulation", t("ResponsiveDesign") ],
       links: {
-        live: "https://aquamarine-hummingbird-1093cf.netlify.app/",
+        live: "https://an-e-commerce-website-for-selling.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/An-e-commerce_website_for_selling_clothes",
       },
     },
@@ -98,7 +113,7 @@ const AllProjects = () => {
       description: t("bigDescPortfolioMohamed"),
       tech: ["React.js", "React Bootstrap", "SCSS", "EmailJS", t("ResponsiveDesign") ],
       links: {
-        live: "https://my-portfolio-marei.netlify.app/",
+        live: "https://mohamed-marei.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/portfolio-2",
       },
     },
@@ -109,7 +124,7 @@ const AllProjects = () => {
       description: t("bigDescToDo"),
       tech: ["HTML", "CSS", "JavaScript", "LocalStorage", "DOM Manipulation", t("ResponsiveDesign") ],
       links: {
-        live: "https://todoollistt.netlify.app/",
+        live: "https://to-do-list-7lk8.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/ToDoList_App",
       },
     },
@@ -120,7 +135,7 @@ const AllProjects = () => {
       description: t("bigDescGimini"),
       tech: ["HTML", "CSS", "JavaScript","Rest-APIs", "LocalStorage", "DOM Manipulation", t("ResponsiveDesign") ],
       links: {
-        live: "https://gemiiniclone.netlify.app/",
+        live: "https://gemini-clone-two-sand.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/Gemini_Clone",
       },
     },
@@ -131,7 +146,7 @@ const AllProjects = () => {
       description: t("bigDescCruds"),
       tech: ["HTML", "CSS", "JavaScript", "LocalStorage", "DOM Manipulation" ],
       links: {
-        live: "https://gemiiniclone.netlify.app/",
+        live: "https://javascript-project-cruds.vercel.app/",
         github: "https://github.com/Abdelrohman-Mousa/Gemini_Clone",
       },
     },

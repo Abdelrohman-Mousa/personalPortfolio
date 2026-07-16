@@ -192,6 +192,29 @@
   
   "engineeringTitle": "Engineering Consulting Platform",
 
-  "engineeringShortDescription": "A modern multilingual engineering consulting platform built with React and Firebase. It includes service management, project showcase, contact forms, responsive design, and an admin dashboard for managing website content."
+  "engineeringShortDescription": "A modern multilingual engineering consulting platform built with React and Firebase. It includes service management, project showcase, contact forms, responsive design, and an admin dashboard for managing website content.",
+
+
+  "engineeringBigDesc": "Engineering Consulting Platform is a modern web application developed for an engineering consultancy company. It provides a professional online presence where clients can explore engineering services, browse completed projects, submit consultation requests, and contact the company. The platform includes a secure admin dashboard for managing projects, services, messages, and website content. Built with React, TypeScript, Firebase, and SCSS, the application delivers excellent performance, multilingual support, responsive design, and a smooth user experience across all devices.",
+
+  "engineering": {
+    "keyFeature1": "Modern and responsive user interface for all devices.",
+    "keyFeature2": "Multilingual support (Arabic, English, and French).",
+    "keyFeature3": "Secure Firebase Authentication for administrators.",
+    "keyFeature4": "Admin dashboard for managing projects, services, and messages.",
+    "keyFeature5": "Consultation request and contact forms with EmailJS integration.",
+    "keyFeature6": "Image and document uploads using Cloudinary.",
+    "keyFeature7": "SEO-friendly architecture with optimized performance.",
+    "keyFeature8": "Smooth animations and professional user experience.",
+
+    "challenge1": "🏆 Challenge: Building a scalable admin dashboard with secure authentication.\n✅ Solution: Implemented Firebase Authentication, Firestore security rules, and protected routes.",
+
+    "challenge2": "🏆 Challenge: Supporting multiple languages while preserving layout direction.\n✅ Solution: Integrated React i18next with dynamic RTL/LTR switching.",
+
+    "challenge3": "🏆 Challenge: Managing images and documents efficiently.\n✅ Solution: Used Cloudinary for optimized cloud storage and media delivery.",
+
+    "challenge4": "🏆 Challenge: Ensuring responsiveness across all screen sizes.\n✅ Solution: Developed a fully responsive layout using SCSS, Flexbox, Grid, and custom breakpoints."
+  }
+
 
 }

@@ -101,33 +101,57 @@ const projects = [
       github: "https://github.com/Abdelrohman-Mousa/chatApp" ,
     },
   },
-  // Prayer
-   {
-    id: 3,
-    img: "./assets/images/prayer.png",
-    title: t("MuslimPrayerTitle"),
-    desc: t("prayerShortDescription"),
-    skills: ["React.js", "Material UI", "Moment.js", "Aladhan API",  t("ResponsiveDesign")],
-    descAboutProjects:t("prayerBigDesc"),
-    keyFeatures: [
-     t("prayer.keyFeature1"),
-     t("prayer.keyFeature2"),
-     t("prayer.keyFeature3"),
-     t("prayer.keyFeature4"),
-     t("prayer.keyFeature5"),
-     t("prayer.keyFeature6"),
-   ],
-   ChallengesSolutions: [
-      t("prayer.challenge1"),
-      t("prayer.challenge2"),
-      t("prayer.challenge3"),
-      t("prayer.challenge4"),
+  // Engineering Consulting Platform
+{
+  id: 3,
+
+  img: "./assets/images/engineering-consulting.png",
+
+  title: t("engineeringTitle"),
+
+  desc: t("engineeringShortDescription"),
+
+  skills: [
+    "React.js",
+    "TypeScript",
+    "SCSS",
+    "Firebase",
+    "React Router",
+    "React i18next",
+    "Syncfusion",
+    "Sentry",
+    "Framer Motion",
+    "Tailwind CSS",
+    "EmailJS",
+    "Cloudinary",
+    "Responsive Design",
   ],
-    links: {
-      live: "https://glittering-gecko-4ba62d.netlify.app/",
-      github: "https://github.com/Abdelrohman-Mousa/Prayer" ,
-    },
+
+  descAboutProjects: t("engineeringBigDesc"),
+
+  keyFeatures: [
+    t("engineering.keyFeature1"),
+    t("engineering.keyFeature2"),
+    t("engineering.keyFeature3"),
+    t("engineering.keyFeature4"),
+    t("engineering.keyFeature5"),
+    t("engineering.keyFeature6"),
+    t("engineering.keyFeature7"),
+    t("engineering.keyFeature8"),
+  ],
+
+  ChallengesSolutions: [
+    t("engineering.challenge1"),
+    t("engineering.challenge2"),
+    t("engineering.challenge3"),
+    t("engineering.challenge4"),
+  ],
+
+  links: {
+    live: "https://engineering-consulting-platform.vercel.app/",
+    github: "https://github.com/Abdelrohman-Mousa/Engineering-Consulting-Platform",
   },
+},
   // ECommerce
   {
     id: 4,
