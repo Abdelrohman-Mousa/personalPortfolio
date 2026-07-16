@@ -48,18 +48,48 @@ const Project = () => {
 
     // JSON
     const projects = [
+      
       {
-        id: 2,
-        img: "./assets/images/chat.png",
-        title: t("chatProjectTitle"),
-        desc: t("ShortDescriptionChat"),
-        skills: ["React.js", "React Router","SCSS", "Tailwind CSS", "Framer Motion", "Firebase"],
+        id: 3,
+        img: "./assets/images/engineering-consulting.png",
+
+        title: t("engineeringTitle"),
+
+        desc: t("engineeringShortDescription"),
+
+        skills: [
+          "React.js",
+          "TypeScript",
+          "SCSS",
+          "Firebase",
+          "React Router",
+          "i18next",
+          "Framer Motion",
+          "Syncfusion",
+          t("ResponsiveDesign"),
+        ],
+
         links: [
-          { icon: "./assets/icons/eye.png", text: t("ViewDetails"), type: "details" },
-          { icon: "./assets/icons/live-link1.png", text: t("LiveDemo"), type: "external", url: "https://friendly-clafoutis-b25ad2.netlify.app/" },
-          { icon: "./assets/icons/github.png", text: t("GitHub"),type: "external", url: "https://github.com/Abdelrohman-Mousa/chatApp" },
-        ]
-      },
+          {
+            icon: "./assets/icons/eye.png",
+            text: t("ViewDetails"),
+            type: "details",
+          },
+          {
+            icon: "./assets/icons/live-link1.png",
+            text: t("LiveDemo"),
+            type: "external",
+            url: "https://engineering-consulting-platform.vercel.app/",
+          },
+          {
+            icon: "./assets/icons/github.png",
+            text: t("GitHub"),
+            type: "external",
+            url: "https://github.com/Abdelrohman-Mousa/engineering-consulting",
+          },
+         ],
+        },
+
       {
         id: 1,
         img: "./assets/images/dashboard.png",
@@ -72,18 +102,19 @@ const Project = () => {
           { icon: "./assets/icons/github.png", text: t("GitHub"), type: "external", url: "https://github.com/Abdelrohman-Mousa/travel-agency-dashboard" },
           ]
         },
+        
         {
-          id: 3,
-          img: "./assets/images/prayer.png",
-          title: t("MuslimPrayerTitle"),
-          desc: t("prayerShortDescription"),
-          skills: ["React.js", "Material UI", "Moment.js", "Aladhan API",  t("ResponsiveDesign")],
+          id: 2,
+          img: "./assets/images/chat.png",
+          title: t("chatProjectTitle"),
+          desc: t("ShortDescriptionChat"),
+          skills: ["React.js", "React Router","SCSS", "Tailwind CSS", "Framer Motion", "Firebase"],
           links: [
             { icon: "./assets/icons/eye.png", text: t("ViewDetails"), type: "details" },
-            { icon: "./assets/icons/live-link1.png", text: t("LiveDemo"), type: "external", url: "https://glittering-gecko-4ba62d.netlify.app/" },
-            { icon: "./assets/icons/github.png", text: t("GitHub"), type: "external", url: "https://github.com/Abdelrohman-Mousa/Prayer" },
-              ]
-            },
+            { icon: "./assets/icons/live-link1.png", text: t("LiveDemo"), type: "external", url: "https://chat-app-rn1c.vercel.app/" },
+            { icon: "./assets/icons/github.png", text: t("GitHub"),type: "external", url: "https://github.com/Abdelrohman-Mousa/chatApp" },
+          ]
+        },
             {
               id: 4,
               img: "./assets/images/commerce.png",
@@ -92,7 +123,7 @@ const Project = () => {
               skills: ["HTML", "CSS", "JavaScript", "LocalStorage", "DOM Manipulation", t("ResponsiveDesign")],
               links: [
                 { icon: "./assets/icons/eye.png", text: t("ViewDetails"), type: "details" },
-                { icon: "./assets/icons/live-link1.png", text: t("LiveDemo"), type: "external", url: "https://aquamarine-hummingbird-1093cf.netlify.app/" },
+                { icon: "./assets/icons/live-link1.png", text: t("LiveDemo"), type: "external", url: "https://an-e-commerce-website-for-selling.vercel.app/" },
                 { icon: "./assets/icons/github.png", text: t("GitHub"), type: "external", url: "https://github.com/Abdelrohman-Mousa/An-e-commerce_website_for_selling_clothes" },
               ]
             },

@@ -187,6 +187,11 @@
   "Sending": "Sending...",
   "messagesuccessfully": "✔️ The message was sent successfully",
   "Errormessage": "❌ Error sending the message",
-  "Copyright": "All Rights Reserved Abdelrohman Marey © 2026"
+  "Copyright": "All Rights Reserved Abdelrohman Marey © 2026",
+
+  
+  "engineeringTitle": "Engineering Consulting Platform",
+
+  "engineeringShortDescription": "A modern multilingual engineering consulting platform built with React and Firebase. It includes service management, project showcase, contact forms, responsive design, and an admin dashboard for managing website content."
 
 }
