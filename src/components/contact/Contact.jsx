@@ -33,7 +33,7 @@ const Contact = () => {
     e.preventDefault();
     setLoading(true);
 
-    emailjs.sendForm('service_6mlr5jh', 'template_pzfs93o', formRef.current, '1wtAkqRzMP0zqrDeN')
+    emailjs.sendForm('service_su9nba8', 'template_d9ni09m', formRef.current, '1wtAkqRzMP0zqrDeN')
       .then((result) => {
           setSuccess(true);
           setLoading(false);
@@ -79,9 +79,26 @@ const Contact = () => {
 
       <div className='formContact'>
         <form ref={formRef} onSubmit={sendEmail}>
-          <input type="text" required placeholder={t("YourName")} name='name' />
-          <input type="email" required placeholder={t("YourEmail")} name='email' />
-          <textarea rows={8} placeholder={t("Message")}  name='message'/>
+          <input 
+            type="text" 
+            required
+            placeholder={t("YourName")}
+            name="client_name" 
+          />
+
+          <input 
+            type="email"
+            required 
+            placeholder={t("YourEmail")} 
+            name="to_email"
+          />
+
+          <textarea 
+            rows={8} 
+            placeholder={t("Message")} 
+            name='message'
+          />
+
           <button disabled={loading}>
             {loading ? t("Sending") : t("SendMessage")}
           </button>
